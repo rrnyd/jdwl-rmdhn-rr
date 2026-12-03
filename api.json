@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T01:32:12.333Z",
+    "generated_at": "2026-12-04T02:13:20.047Z",
     "timezone": "Asia/Jakarta (WIB)",
     "source": "Tirto.id / Bimas Islam Kemenag RI",
     "location": {
@@ -11,7 +11,7 @@
   },
   "current": {
     "date": "Kamis, 19 Februari 2026",
-    "time_now": "01:32:12",
+    "time_now": "02:13:20",
     "status": "Sahur",
     "progress_percent": 0,
     "ramadan_day": 1
@@ -20,8 +20,8 @@
     "target_event": "Imsak",
     "target_time": "05:05",
     "target_time_12h": "5:05 AM",
-    "remaining": "03:32:48",
-    "remaining_seconds": 12768,
+    "remaining": "02:51:40",
+    "remaining_seconds": 10300,
     "is_tomorrow": false
   },
   "next_prayer": {
