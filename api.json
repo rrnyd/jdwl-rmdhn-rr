@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T05:56:45.852Z",
+    "generated_at": "2026-12-09T09:12:08.910Z",
     "timezone": "Asia/Jakarta (WIB)",
     "source": "Tirto.id / Bimas Islam Kemenag RI",
     "location": {
@@ -11,17 +11,17 @@
   },
   "current": {
     "date": "Kamis, 19 Februari 2026",
-    "time_now": "05:56:45",
+    "time_now": "09:12:08",
     "status": "Berpuasa",
-    "progress_percent": 6,
+    "progress_percent": 30,
     "ramadan_day": 1
   },
   "countdown": {
     "target_event": "Buka Puasa",
     "target_time": "18:41",
     "target_time_12h": "6:41 PM",
-    "remaining": "12:44:15",
-    "remaining_seconds": 45855,
+    "remaining": "09:28:52",
+    "remaining_seconds": 34132,
     "is_tomorrow": false
   },
   "next_prayer": {
